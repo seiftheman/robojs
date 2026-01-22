@@ -198,7 +198,7 @@ class Client extends EventEmitter {
         }
         resolve(new Guild(guildData, this))
       } else {
-        reject(`An error occoured while fetching a guild: ${call.status}, ${call.statusText}`);
+        reject(`An error occured while fetching a guild: ${call.status}, ${call.statusText}`);
       }
     });
   }
