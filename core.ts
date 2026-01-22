@@ -131,7 +131,7 @@ class Message {
   createReply = async (content: string) => {
     const call = await axiosInstanceAll.get(`https://discord.com/api/v9/channels/${this.id}`);
     if (call.status !== 200) {
-      throw new Error(`An error occoured while replying: ${call.status}, ${call.statusText}.`)
+      throw new Error(`An error occured while replying: ${call.status}, ${call.statusText}.`)
     }
     const guildid = call.data.guild_id;
     const params = {
